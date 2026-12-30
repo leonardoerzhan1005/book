@@ -27,3 +27,8 @@ async def create_book(book: Book):
 @app.get("/books")
 async def get_books():
     return []
+
+
+@app.get("/books/{book_id}")
+async def get_book(book_id: int):
+    return {"book_id": book_id}
