@@ -22,3 +22,8 @@ async def say_hello(name: str):
 @app.post("/books", status_code=201, response_model=Book)
 async def create_book(book: Book):
     return book
+
+
+@app.get("/books")
+async def get_books():
+    return []
